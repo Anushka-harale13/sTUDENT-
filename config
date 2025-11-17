@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Anushkaharale13/C2_G8_STUDENT_DROPOUT_PREDICTION_SYTEM.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
